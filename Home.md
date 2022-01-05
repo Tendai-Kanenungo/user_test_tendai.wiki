@@ -2,9 +2,11 @@ Welcome to the user_test_tendai wiki!
 
 Syntax: 
 
-| col1 | col2 | col3 |
+|Nationality| Age| Color |
 --- | --- | ---
-| col1 text | col2 text | col3 text |
+|Zimbabwe|18|Black|
+
+
 
 Example:
 | Information type | Description |
